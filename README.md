@@ -1,0 +1,1 @@
+This project involved developing a RAG pipeline that loads the Constitution of Kenya (2010),and provides answers about it to provide quick insights into the landmark document. Sample questions testing the application demonstrate how one can interact with it to gather more information about the country's anchor laws."# RAG-The-2010-Constitution-of-Kenya" 
